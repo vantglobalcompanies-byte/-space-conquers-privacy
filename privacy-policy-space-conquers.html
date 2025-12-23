@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - SPACE CONQUERS | VANT GLOBAL, LTD</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body { 
+            font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #4facfe 75%, #00f2fe 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            min-height: 100vh;
+            padding: 60px 20px;
+            position: relative;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        /* Efecto de partículas/estrellas de fondo */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(2px 2px at 20% 30%, white, transparent),
+                radial-gradient(2px 2px at 60% 70%, white, transparent),
+                radial-gradient(1px 1px at 50% 50%, white, transparent),
+                radial-gradient(1px 1px at 80% 10%, white, transparent),
+                radial-gradient(2px 2px at 90% 60%, white, transparent),
+                radial-gradient(1px 1px at 33% 80%, white, transparent),
+                radial-gradient(1px 1px at 75% 40%, white, transparent);
+            background-size: 200% 200%;
+            background-position: 0% 0%;
+            animation: sparkle 20s linear infinite;
+            opacity: 0.3;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0;
+            border-radius: 20px;
+            box-shadow: 
+                0 20px 60px rgba(0, 0, 0, 0.3),
+                0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+            position: relative;
+            z-index: 2;
+            overflow: hidden;
+        }
+        
+        .company-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .company-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: gridMove 20s linear infinite;
+        }
+        
+        @keyframes gridMove {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+        
+        .company-header h1 {
+            color: white;
+            border: none;
+            margin: 0;
+            padding: 0;
+            font-size: 3em;
+            font-weight: 700;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .company-info {
+            font-size: 1.1em;
+            margin-top: 15px;
+            opacity: 0.95;
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+        
+        .company-info strong {
+            font-size: 1.3em;
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            letter-spacing: 3px;
+        }
+        
+        .content-wrapper {
+            padding: 50px 60px;
+        }
+        
+        h1 { 
+            color: #1a1a1a;
+            border-bottom: 4px solid #667eea;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        
+        h2 { 
+            color: #667eea;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            border-left: 6px solid #764ba2;
+            padding-left: 20px;
+            font-size: 1.8em;
+            font-weight: 600;
+        }
+        
+        h3 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+        
+        a { 
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        a:hover { 
+            border-bottom: 2px solid #667eea;
+            color: #764ba2;
+        }
+        
+        .important { 
+            background: linear-gradient(135deg, #e8f4f8 0%, #f0e8f8 100%);
+            padding: 25px 30px;
+            border-left: 6px solid #667eea;
+            margin: 30px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.1);
+        }
+        
+        .legal-notice {
+            background: linear-gradient(135deg, #fff9e6 0%, #ffe6f0 100%);
+            border-left: 6px solid #ffc107;
+            padding: 25px 30px;
+            margin: 30px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(255, 193, 7, 0.1);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 40px 30px 30px 30px;
+            border-top: 3px solid #e0e0e0;
+            color: #666;
+            font-size: 0.95em;
+            background: linear-gradient(to bottom, transparent, rgba(102, 126, 234, 0.03));
+        }
+        
+        ul {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+        
+        li {
+            margin: 12px 0;
+            line-height: 1.8;
+        }
+        
+        p {
+            margin: 15px 0;
+            color: #333;
+        }
+        
+        strong {
+            color: #667eea;
+            font-weight: 600;
+        }
+        
+        ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+        
+        ol li {
+            margin: 15px 0;
+        }
+        
+        hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+        
+        /* Efectos de hover para secciones importantes */
+        .important:hover, .legal-notice:hover {
+            transform: translateX(5px);
+            transition: transform 0.3s ease;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .company-header h1 {
+                font-size: 2em;
+            }
+            
+            .content-wrapper {
+                padding: 30px 25px;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="company-header">
+            <h1>PRIVACY POLICY</h1>
+            <div class="company-info">
+                <strong>VANT GLOBAL, LTD</strong><br>
+                Protected under International and United States Law
+            </div>
+        </div>
+
+        <div class="content-wrapper">
+        <p><strong>Effective Date:</strong> December 23, 2024</p>
+        <p><strong>Last Updated:</strong> December 23, 2024</p>
+        
+        <div class="legal-notice">
+            <h3>⚖️ Legal Notice</h3>
+            <p><strong>VANT GLOBAL, LTD</strong> is an international company operating under the laws of Andorra 
+            and protected by international treaties, European Union data protection regulations, and United States 
+            federal law. This Privacy Policy complies with:</p>
+            <ul>
+                <li>General Data Protection Regulation (GDPR) - European Union</li>
+                <li>California Consumer Privacy Act (CCPA) - United States</li>
+                <li>Children's Online Privacy Protection Act (COPPA) - United States</li>
+                <li>Lei Geral de Proteção de Dados (LGPD) - Brazil</li>
+                <li>International data protection standards and treaties</li>
+            </ul>
+        </div>
+
+        <div class="important">
+            <strong>📱 Quick Summary:</strong> This application ("SPACE CONQUERS") is operated by VANT GLOBAL, LTD. 
+            We collect minimal data necessary for advertising and analytics. We use Vungle and Chartboost ad networks. 
+            You can opt-out of personalized ads in your device settings. Your data is protected under international law.
+        </div>
+
+        <h2>1. Company Information</h2>
+        <p><strong>Legal Entity:</strong> VANT GLOBAL, LTD</p>
+        <p><strong>Registration:</strong> Andorra (international jurisdiction)</p>
+        <p><strong>Contact Email:</strong> vantglobalcompanies@gmail.com</p>
+        <p><strong>Legal Jurisdiction:</strong> Andorra, European Economic Area, United States (where applicable)</p>
+        <p><strong>Data Protection Officer:</strong> Available upon request at vantglobalcompanies@gmail.com</p>
+
+        <h2>2. Scope and Applicability</h2>
+        <p>This Privacy Policy applies to all users of "SPACE CONQUERS" worldwide, including but not limited to:</p>
+        <ul>
+            <li>🇦🇩 Users in Andorra and the European Economic Area (GDPR applies)</li>
+            <li>🇺🇸 Users in the United States (COPPA, CCPA, and federal law applies)</li>
+            <li>🌎 Users in Latin America (including Brazil - LGPD applies)</li>
+            <li>🌍 All other international users</li>
+        </ul>
+
+        <h2>3. Information We Collect</h2>
+        
+        <h3>3.1 Automatically Collected Information</h3>
+        <p>VANT GLOBAL, LTD collects the following information automatically when you use our application:</p>
+        <ul>
+            <li><strong>Device Identifiers:</strong>
+                <ul>
+                    <li>Android Advertising ID (AAID) - resettable identifier for advertising</li>
+                    <li>Device model and manufacturer</li>
+                    <li>Operating system version</li>
+                </ul>
+            </li>
+            <li><strong>Usage Data:</strong>
+                <ul>
+                    <li>Gameplay duration and session length</li>
+                    <li>Levels completed and game progress</li>
+                    <li>In-app interactions and feature usage</li>
+                    <li>Ad views and interactions</li>
+                </ul>
+            </li>
+            <li><strong>Technical Information:</strong>
+                <ul>
+                    <li>IP address (for approximate location - country/region level only)</li>
+                    <li>App performance metrics</li>
+                    <li>Crash reports and diagnostic data</li>
+                    <li>Screen resolution and device specifications</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3>3.2 Information We DO NOT Collect</h3>
+        <p>VANT GLOBAL, LTD does NOT collect:</p>
+        <ul>
+            <li>❌ Personal identification information (name, email, phone number)</li>
+            <li>❌ Precise GPS location or geolocation tracking</li>
+            <li>❌ Access to contacts, photos, camera, or microphone</li>
+            <li>❌ Financial information or payment data</li>
+            <li>❌ Biometric data or health information</li>
+            <li>❌ User-generated content or communications</li>
+        </ul>
+
+        <h2>4. How We Use Your Information</h2>
+        <p>VANT GLOBAL, LTD uses collected information for the following purposes:</p>
+        <ul>
+            <li><strong>Advertising:</strong> Display personalized advertisements through our third-party partners</li>
+            <li><strong>Analytics:</strong> Understand user behavior and improve game performance</li>
+            <li><strong>Performance Optimization:</strong> Fix bugs, prevent crashes, and enhance user experience</li>
+            <li><strong>Security:</strong> Detect and prevent fraud, abuse, and unauthorized access</li>
+            <li><strong>Legal Compliance:</strong> Comply with applicable laws, regulations, and legal processes</li>
+        </ul>
+
+        <h2>5. Third-Party Advertising Partners</h2>
+        <p>VANT GLOBAL, LTD works with the following advertising networks:</p>
+
+        <h3>5.1 Vungle, Inc.</h3>
+        <ul>
+            <li><strong>Service:</strong> Video and display advertising</li>
+            <li><strong>Data Collected:</strong> Advertising ID, device information, ad interaction data</li>
+            <li><strong>Privacy Policy:</strong> <a href="https://vungle.com/privacy/" target="_blank">https://vungle.com/privacy/</a></li>
+            <li><strong>Opt-Out:</strong> <a href="https://vungle.com/opt-out/" target="_blank">https://vungle.com/opt-out/</a></li>
+            <li><strong>Location:</strong> United States</li>
+        </ul>
+
+        <h3>5.2 Chartboost, Inc.</h3>
+        <ul>
+            <li><strong>Service:</strong> Interstitial and rewarded video advertising</li>
+            <li><strong>Data Collected:</strong> Advertising ID, device information, ad interaction data</li>
+            <li><strong>Privacy Policy:</strong> <a href="https://answers.chartboost.com/en-us/articles/200780269" target="_blank">Chartboost Privacy Policy</a></li>
+            <li><strong>Location:</strong> United States</li>
+        </ul>
+
+        <div class="important">
+            <strong>Important:</strong> These third-party services have their own privacy policies and data practices. 
+            VANT GLOBAL, LTD is not responsible for their data handling. We carefully select partners that comply 
+            with international privacy standards.
+        </div>
+
+        <h2>6. Legal Basis for Processing (GDPR - EU/EEA)</h2>
+        <p>For users in the European Union, European Economic Area, and Andorra, VANT GLOBAL, LTD processes your data based on:</p>
+        <ul>
+            <li><strong>Consent (Article 6(1)(a) GDPR):</strong> By installing and using the app, you consent to data collection as described</li>
+            <li><strong>Legitimate Interest (Article 6(1)(f) GDPR):</strong> Analytics, fraud prevention, and service improvement</li>
+            <li><strong>Legal Obligation (Article 6(1)(c) GDPR):</strong> Compliance with applicable laws and regulations</li>
+        </ul>
+
+        <h2>7. Your Privacy Rights</h2>
+
+        <h3>7.1 European Union / EEA Users (GDPR Rights)</h3>
+        <p>Under the General Data Protection Regulation, you have the following rights:</p>
+        <ul>
+            <li><strong>Right of Access (Article 15):</strong> Request a copy of your personal data</li>
+            <li><strong>Right to Rectification (Article 16):</strong> Correct inaccurate or incomplete data</li>
+            <li><strong>Right to Erasure (Article 17):</strong> Request deletion of your personal data ("Right to be Forgotten")</li>
+            <li><strong>Right to Restrict Processing (Article 18):</strong> Limit how we process your data</li>
+            <li><strong>Right to Data Portability (Article 20):</strong> Receive your data in a structured, machine-readable format</li>
+            <li><strong>Right to Object (Article 21):</strong> Object to processing based on legitimate interest</li>
+            <li><strong>Right to Withdraw Consent (Article 7(3)):</strong> Withdraw consent at any time</li>
+            <li><strong>Right to Lodge a Complaint:</strong> File a complaint with your local supervisory authority</li>
+        </ul>
+
+        <h3>7.2 United States / California Users (CCPA Rights)</h3>
+        <p>Under the California Consumer Privacy Act, you have the following rights:</p>
+        <ul>
+            <li><strong>Right to Know:</strong> Know what personal information we collect, use, and disclose</li>
+            <li><strong>Right to Delete:</strong> Request deletion of your personal information</li>
+            <li><strong>Right to Opt-Out:</strong> Opt-out of the "sale" of personal information (we do NOT sell data)</li>
+            <li><strong>Right to Non-Discrimination:</strong> Equal service regardless of exercising your privacy rights</li>
+        </ul>
+
+        <h3>7.3 Brazil Users (LGPD Rights)</h3>
+        <p>Under the Lei Geral de Proteção de Dados, you have rights including access, correction, deletion, and portability of your data.</p>
+
+        <h3>7.4 How to Exercise Your Rights</h3>
+        <p>To exercise any of these rights, contact us at:</p>
+        <div class="important">
+            <strong>Email:</strong> vantglobalcompanies@gmail.com<br>
+            <strong>Subject Line:</strong> "Privacy Rights Request - SPACE CONQUERS"<br>
+            <strong>Response Time:</strong> We will respond within 30 days (GDPR) or 45 days (CCPA)
+        </div>
+
+        <h2>8. How to Opt-Out of Personalized Advertising</h2>
+
+        <h3>8.1 Android Device Settings</h3>
+        <ol>
+            <li>Open your device <strong>Settings</strong></li>
+            <li>Navigate to <strong>Google → Ads</strong></li>
+            <li>Enable <strong>"Opt out of Ads Personalization"</strong></li>
+            <li>Alternatively, tap <strong>"Reset advertising ID"</strong> to get a new identifier</li>
+        </ol>
+
+        <h3>8.2 Industry Opt-Out Tools</h3>
+        <ul>
+            <li><strong>NAI (Network Advertising Initiative):</strong> <a href="https://optout.networkadvertising.org/" target="_blank">optout.networkadvertising.org</a></li>
+            <li><strong>DAA (Digital Advertising Alliance):</strong> <a href="https://optout.aboutads.info/" target="_blank">optout.aboutads.info</a></li>
+            <li><strong>EDAA (European Interactive Digital Advertising Alliance):</strong> <a href="https://www.youronlinechoices.eu/" target="_blank">youronlinechoices.eu</a></li>
+        </ul>
+
+        <p><strong>Note:</strong> Opting out will NOT stop all ads, but they will be less relevant to your interests.</p>
+
+        <h2>9. Data Security and Protection</h2>
+        <p>VANT GLOBAL, LTD implements industry-standard security measures to protect your information:</p>
+        <ul>
+            <li><strong>Encryption in Transit:</strong> All data transmission uses HTTPS/TLS 1.2+ encryption</li>
+            <li><strong>Secure Infrastructure:</strong> Data stored on secure servers with access controls</li>
+            <li><strong>Limited Access:</strong> Only authorized personnel can access personal data</li>
+            <li><strong>Regular Audits:</strong> Periodic security assessments and vulnerability testing</li>
+            <li><strong>Incident Response:</strong> Procedures in place for data breach notification as required by law</li>
+        </ul>
+
+        <div class="legal-notice">
+            <strong>⚠️ Security Disclaimer:</strong> While we implement reasonable security measures, no method of 
+            transmission over the internet is 100% secure. VANT GLOBAL, LTD cannot guarantee absolute security but 
+            commits to maintaining industry-standard protections.
+        </div>
+
+        <h2>10. Data Retention</h2>
+        <p>VANT GLOBAL, LTD retains personal data only as long as necessary for the purposes described:</p>
+        <ul>
+            <li><strong>Active Users:</strong> While you continue using the application</li>
+            <li><strong>Analytics Data:</strong> Up to 26 months (standard analytics retention period)</li>
+            <li><strong>Advertising Data:</strong> Managed by third-party ad networks (see their retention policies)</li>
+            <li><strong>Legal Requirements:</strong> Longer retention if required by law or legal proceedings</li>
+            <li><strong>After App Deletion:</strong> Most data automatically deleted; some anonymized analytics retained</li>
+        </ul>
+
+        <h2>11. International Data Transfers</h2>
+        <p>VANT GLOBAL, LTD is an international company. Your data may be transferred to and processed in countries 
+        outside your country of residence, including:</p>
+        <ul>
+            <li>🇺🇸 United States (where our advertising partners operate)</li>
+            <li>🇪🇺 European Union / European Economic Area</li>
+            <li>🇦🇩 Andorra (our primary jurisdiction)</li>
+        </ul>
+
+        <p>These transfers are protected by:</p>
+        <ul>
+            <li><strong>EU-US Data Privacy Framework:</strong> For transfers to the United States</li>
+            <li><strong>Standard Contractual Clauses (SCCs):</strong> EU-approved data transfer agreements</li>
+            <li><strong>Adequacy Decisions:</strong> EU Commission-approved countries with adequate protection</li>
+            <li><strong>Appropriate Safeguards:</strong> As required by GDPR Article 46</li>
+        </ul>
+
+        <h2>12. Children's Privacy Protection</h2>
+        <p>VANT GLOBAL, LTD is committed to protecting children's privacy:</p>
+        <ul>
+            <li><strong>Age Restriction:</strong> This app is NOT directed to children under 13 years (USA - COPPA) or under 16 years (EU - GDPR)</li>
+            <li><strong>No Knowingly Collection:</strong> We do NOT knowingly collect personal data from children</li>
+            <li><strong>Parental Rights:</strong> Parents can request deletion of their child's data</li>
+            <li><strong>Immediate Deletion:</strong> If we discover child data was collected, we delete it immediately</li>
+        </ul>
+
+        <div class="important">
+            <strong>📧 Parents/Guardians:</strong> If you believe your child has provided information to us, 
+            contact us immediately at <strong>vantglobalcompanies@gmail.com</strong> with "Child Privacy" in the subject line.
+        </div>
+
+        <h2>13. Cookies and Similar Technologies</h2>
+        <p>Our application may use technologies similar to cookies for:</p>
+        <ul>
+            <li>Remembering user preferences and settings</li>
+            <li>Analyzing usage patterns and app performance</li>
+            <li>Delivering personalized advertisements</li>
+            <li>Improving overall user experience</li>
+        </ul>
+
+        <h2>14. Do Not Track (DNT) Signals</h2>
+        <p>Currently, our application does not respond to "Do Not Track" browser signals. However, you can 
+        opt-out of personalized advertising as described in Section 8.</p>
+
+        <h2>15. Changes to This Privacy Policy</h2>
+        <p>VANT GLOBAL, LTD may update this Privacy Policy from time to time. We will notify you of changes by:</p>
+        <ul>
+            <li>Updating the "Last Updated" date at the top of this policy</li>
+            <li>Displaying an in-app notification for material changes</li>
+            <li>Posting the updated policy at this URL</li>
+            <li>Emailing registered users for significant changes (if applicable)</li>
+        </ul>
+        <p>Your continued use of the application after changes constitutes acceptance of the updated Privacy Policy.</p>
+
+        <h2>16. Supervisory Authorities and Complaints</h2>
+
+        <h3>16.1 European Union / EEA Users</h3>
+        <p>You have the right to lodge a complaint with your local data protection authority:</p>
+        <ul>
+            <li><strong>Andorra:</strong> Agència Andorrana de Protecció de Dades (APDA)<br>
+                Website: <a href="https://www.apda.ad" target="_blank">www.apda.ad</a><br>
+                Address: Carrer Prat de la Creu, 8, AD500 Andorra la Vella, Andorra</li>
+            <li><strong>EU Member States:</strong> <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank">List of EU Data Protection Authorities</a></li>
+        </ul>
+
+        <h3>16.2 United States Users</h3>
+        <ul>
+            <li><strong>Federal Trade Commission (FTC):</strong> <a href="https://www.ftc.gov/complaint" target="_blank">www.ftc.gov/complaint</a></li>
+            <li><strong>California Privacy Protection Agency:</strong> <a href="https://cppa.ca.gov" target="_blank">cppa.ca.gov</a></li>
+        </ul>
+
+        <h3>16.3 Brazil Users</h3>
+        <ul>
+            <li><strong>Autoridade Nacional de Proteção de Dados (ANPD):</strong> <a href="https://www.gov.br/anpd" target="_blank">www.gov.br/anpd</a></li>
+        </ul>
+
+        <h2>17. Legal Compliance and Governing Law</h2>
+        <div class="legal-notice">
+            <h3>⚖️ Governing Law and Jurisdiction</h3>
+            <p>VANT GLOBAL, LTD operates under the following legal framework:</p>
+            <ul>
+                <li><strong>Primary Jurisdiction:</strong> Andorra</li>
+                <li><strong>EU/EEA Compliance:</strong> General Data Protection Regulation (GDPR)</li>
+                <li><strong>US Compliance:</strong> Federal privacy laws including COPPA, CCPA, and applicable state laws</li>
+                <li><strong>International Treaties:</strong> Protected under international data protection agreements</li>
+            </ul>
+            <p>This Privacy Policy shall be governed by and construed in accordance with the laws of Andorra, 
+            without regard to its conflict of law provisions. For users in specific jurisdictions, additional 
+            local laws may apply as described in this policy.</p>
+        </div>
+
+        <h2>18. Contact Information</h2>
+        <div class="important">
+            <p><strong>Company:</strong> VANT GLOBAL, LTD</p>
+            <p><strong>Email:</strong> vantglobalcompanies@gmail.com</p>
+            <p><strong>Application:</strong> SPACE CONQUERS</p>
+            <p><strong>Jurisdiction:</strong> Andorra (International)</p>
+            <p><strong>Data Protection Officer:</strong> Available upon request</p>
+            <p><strong>Response Time:</strong> We aim to respond to all inquiries within 30 days</p>
+        </div>
+
+        <h3>For Privacy-Related Requests:</h3>
+        <p>Please include the following in your email:</p>
+        <ul>
+            <li>Subject line: "Privacy Request - SPACE CONQUERS"</li>
+            <li>Your request type (access, deletion, correction, etc.)</li>
+            <li>Your country/region of residence</li>
+            <li>Device information (if applicable)</li>
+        </ul>
+
+        <h2>19. Effective Date and Acceptance</h2>
+        <p>This Privacy Policy is effective as of <strong>December 23, 2024</strong>.</p>
+        <p>By installing, accessing, or using "SPACE CONQUERS", you acknowledge that you have read, understood, 
+        and agree to be bound by this Privacy Policy and the applicable terms of service.</p>
+
+        </div>
+
+        <div class="footer">
+            <p><strong>© 2024 VANT GLOBAL, LTD. All Rights Reserved.</strong></p>
+            <p>Protected under International Law, European Union Regulations, and United States Federal Law</p>
+            <p>Andorra | European Economic Area | United States</p>
+            <hr style="margin: 20px 0; border: none; border-top: 1px solid #e0e0e0;">
+            <p style="font-size: 0.85em;">
+                This Privacy Policy was last updated on December 23, 2024<br>
+                Version 1.0 | VANT GLOBAL, LTD
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>
